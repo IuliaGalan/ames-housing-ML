@@ -1,6 +1,6 @@
 {
   "name": "p2_depth5_maxpool",
-  "img_size": 64,
+  "img_size": 96,
   "conv_layers": [
     32,
     32,

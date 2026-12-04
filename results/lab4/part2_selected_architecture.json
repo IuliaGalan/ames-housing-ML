@@ -1,12 +1,13 @@
 {
-  "experiment": "p2_filters64",
+  "experiment": "p2_lr_2e3",
   "config": {
-    "name": "p2_filters64",
-    "img_size": 64,
+    "name": "p2_lr_2e3",
+    "img_size": 96,
     "conv_layers": [
+      32,
       64,
-      64,
-      64
+      128,
+      256
     ],
     "kernel_size": 3,
     "stride": 1,
@@ -17,11 +18,11 @@
       128
     ],
     "activation": "relu",
-    "batch_norm": false,
-    "dropout": 0.0,
+    "batch_norm": true,
+    "dropout": 0.5,
     "augment": true,
     "optimizer": "adam",
-    "lr": 0.001,
+    "lr": 0.002,
     "weight_decay": 0.0,
     "l1": 0.0,
     "batch_size": 64,
@@ -29,9 +30,9 @@
     "patience": 5
   },
   "selection_rule": "macro-F1 mediu maxim pe cele 5 fold-uri; la egalitate, devia\u021bie standard mai mic\u0103",
-  "val_f1_mean": 0.7666959689191859,
-  "val_f1_std": 0.011931941336493867,
-  "n_params": 600709,
-  "model_mb": 2.2957963943481445,
-  "train_minutes_total": 6.008050159613291
+  "val_f1_mean": 0.8129813598168758,
+  "val_f1_std": 0.02784259850524934,
+  "n_params": 1570053,
+  "model_mb": 6.006113052368164,
+  "train_minutes_total": 2.22942084868749
 }
