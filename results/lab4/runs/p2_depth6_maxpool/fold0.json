@@ -1,13 +1,13 @@
 {
   "fold": 0,
-  "val_f1": 0.7490934726153411,
-  "val_acc": 0.7574931880108992,
-  "train_f1": 0.7654193744147365,
-  "best_epoch": 29,
+  "val_f1": 0.7542081881835218,
+  "val_acc": 0.7547683923705722,
+  "train_f1": 0.7685546734635945,
+  "best_epoch": 30,
   "epochs_run": 30,
-  "train_seconds": 47.09438467025757,
-  "infer_ms_per_image": 0.1488716141079687,
+  "train_seconds": 16.491872549057007,
+  "infer_ms_per_image": 0.06443245859172105,
   "n_params": 52005,
-  "model_mb": 0.2045431137084961,
-  "device": "cpu"
+  "model_mb": 0.2047262191772461,
+  "device": "cuda"
 }
