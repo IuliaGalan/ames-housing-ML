@@ -1,0 +1,29 @@
+{
+  "name": "p2_pool_avg",
+  "img_size": 96,
+  "conv_layers": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "kernel_size": 3,
+  "stride": 1,
+  "pooling": "avg",
+  "recurrent": null,
+  "rnn_hidden": 128,
+  "fc_layers": [
+    128
+  ],
+  "activation": "relu",
+  "batch_norm": true,
+  "dropout": 0.5,
+  "augment": true,
+  "optimizer": "adam",
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "l1": 0.0,
+  "batch_size": 64,
+  "epochs": 30,
+  "patience": 5
+}

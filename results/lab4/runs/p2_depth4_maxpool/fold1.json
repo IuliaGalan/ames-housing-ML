@@ -1,0 +1,13 @@
+{
+  "fold": 1,
+  "val_f1": 0.7647973445002543,
+  "val_acc": 0.7670299727520435,
+  "train_f1": 0.7909571680593304,
+  "best_epoch": 28,
+  "epochs_run": 30,
+  "train_seconds": 15.96182370185852,
+  "infer_ms_per_image": 0.06419793786404893,
+  "n_params": 176869,
+  "model_mb": null,
+  "device": "cuda"
+}
