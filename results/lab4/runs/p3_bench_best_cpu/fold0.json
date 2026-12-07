@@ -1,0 +1,13 @@
+{
+  "fold": 0,
+  "val_f1": 0.6662142939433195,
+  "val_acc": 0.6743869209809265,
+  "train_f1": 0.604389303659038,
+  "best_epoch": 2,
+  "epochs_run": 3,
+  "train_seconds": 54.350658893585205,
+  "infer_ms_per_image": 2.341608910209801,
+  "n_params": 1570053,
+  "model_mb": 6.005952835083008,
+  "device": "cpu"
+}

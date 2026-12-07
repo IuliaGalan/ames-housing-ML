@@ -1,0 +1,29 @@
+{
+  "name": "p3_bench_gru_cpu",
+  "img_size": 96,
+  "conv_layers": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "kernel_size": 3,
+  "stride": 1,
+  "pooling": "max",
+  "recurrent": "gru",
+  "rnn_hidden": 128,
+  "fc_layers": [
+    128
+  ],
+  "activation": "relu",
+  "batch_norm": true,
+  "dropout": 0.5,
+  "augment": true,
+  "optimizer": "adam",
+  "lr": 0.002,
+  "weight_decay": 0.0,
+  "l1": 0.0,
+  "batch_size": 64,
+  "epochs": 3,
+  "patience": 3
+}
