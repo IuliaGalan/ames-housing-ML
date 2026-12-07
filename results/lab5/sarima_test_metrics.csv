@@ -1,0 +1,10 @@
+Model,Segment,Orizont,MAE,RMSE,MAPE (%),SMAPE (%)
+"SARIMA(2, 0, 2)x(1, 1, 1, 24)",Global (Test),1h,260.45,380.25,15.45,13.88
+"SARIMA(2, 0, 2)x(1, 1, 1, 24)",Zi lucrătoare (Miercuri),1h,215.32,266.7,13.79,14.52
+"SARIMA(2, 0, 2)x(1, 1, 1, 24)",Zi nelucrătoare (Duminică),1h,311.69,425.36,25.74,19.03
+"SARIMA(2, 0, 2)x(1, 1, 1, 24)",Global (Test),6h,527.45,811.81,26.92,20.85
+"SARIMA(2, 0, 2)x(1, 1, 1, 24)",Zi lucrătoare (Miercuri),6h,353.77,521.2,12.73,12.11
+"SARIMA(2, 0, 2)x(1, 1, 1, 24)",Zi nelucrătoare (Duminică),6h,802.6,1141.6,58.62,33.59
+"SARIMA(2, 0, 2)x(1, 1, 1, 24)",Global (Test),24h,526.78,812.38,26.76,20.76
+"SARIMA(2, 0, 2)x(1, 1, 1, 24)",Zi lucrătoare (Miercuri),24h,347.02,515.54,13.36,12.67
+"SARIMA(2, 0, 2)x(1, 1, 1, 24)",Zi nelucrătoare (Duminică),24h,825.53,1153.31,59.38,34.3

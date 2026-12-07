@@ -1,0 +1,4 @@
+Segment,Orizont,MAE,RMSE,MAPE (%),SMAPE (%)
+Global (Val),1h,269.79,394.65,15.8,14.14
+Global (Val),6h,561.84,853.7,28.16,21.42
+Global (Val),24h,565.61,855.49,28.39,21.62

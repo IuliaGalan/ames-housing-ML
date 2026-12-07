@@ -23,9 +23,13 @@ def load_clean_splits(csv_path="results/lab5/traffic_hourly_clean_splits.csv"):
 
 
 def compute_metrics(y_true, y_pred):
-    """Calculează MAE, RMSE, MAPE (%) și SMAPE (%)."""
+    """Calculează MAE, RMSE, MAPE (%) și SMAPE (%), ignorând perechile cu NaN."""
     y_true = np.asarray(y_true, dtype=float)
     y_pred = np.asarray(y_pred, dtype=float)
+    valid = ~np.isnan(y_true) & ~np.isnan(y_pred)
+    y_true = y_true[valid]
+    y_pred = y_pred[valid]
+
     mae = mean_absolute_error(y_true, y_pred)
     rmse = root_mean_squared_error(y_true, y_pred)
     mask = y_true > 0
@@ -45,17 +49,21 @@ def evaluate_and_plot_horizons(
     preds_by_horizon,
     target_dates=TARGET_DAYS,
     model_name="Model",
+    segment_label="Global (Test)",
 ):
     """
     Evaluează și plotează predicțiile unui model pentru orizonturile [1, 6, 24] ore
-    pe setul global de test și pe zilele țintă (zi lucrătoare vs. zi nelucrătoare).
+    pe întregul set primit (`segment_label`) și pe zilele țintă (zi lucrătoare vs. zi nelucrătoare).
     preds_by_horizon: dict {1: pd.Series, 6: pd.Series, 24: pd.Series}
     """
     rows = []
     for h, pred_series in preds_by_horizon.items():
         common_idx = actual_series.index.intersection(pred_series.index)
-        m_all = compute_metrics(actual_series.loc[common_idx], pred_series.loc[common_idx])
-        rows.append({"Model": model_name, "Segment": "Global (Test)", "Orizont": f"{h}h", **m_all})
+        valid_idx = common_idx[
+            actual_series.loc[common_idx].notna() & pred_series.loc[common_idx].notna()
+        ]
+        m_all = compute_metrics(actual_series.loc[valid_idx], pred_series.loc[valid_idx])
+        rows.append({"Model": model_name, "Segment": segment_label, "Orizont": f"{h}h", **m_all})
 
         for label, day_str in target_dates.items():
             day_actual = actual_series.loc[day_str]

@@ -1,0 +1,25 @@
+Model,Segment,Orizont,MAE,RMSE,MAPE (%),SMAPE (%)
+Naiv (lag = h),Global (Test),1h,616.15,841.22,27.75,27.16
+Naiv (lag = h),Zi lucrătoare (Miercuri),1h,721.38,946.93,31.64,30.08
+Naiv (lag = h),Zi nelucrătoare (Duminică),1h,435.62,543.3,27.52,25.66
+Naiv (lag = h),Global (Val),1h,589.14,812.41,27.09,26.17
+Naiv (lag = h),Global (Test),6h,2444.91,2906.73,182.65,88.83
+Naiv (lag = h),Zi lucrătoare (Miercuri),6h,2716.25,3203.32,193.95,92.16
+Naiv (lag = h),Zi nelucrătoare (Duminică),6h,2017.88,2390.15,181.9,90.88
+Naiv (lag = h),Global (Val),6h,2380.54,2843.88,176.92,88.58
+Naiv (lag = h),Global (Test),24h,530.79,988.99,24.27,21.2
+Naiv (lag = h),Zi lucrătoare (Miercuri),24h,158.29,254.12,8.68,7.93
+Naiv (lag = h),Zi nelucrătoare (Duminică),24h,592.88,653.13,43.43,32.32
+Naiv (lag = h),Global (Val),24h,496.05,972.22,21.65,19.02
+Seasonal naive (168h),Global (Test),1h,205.86,333.91,9.25,8.74
+Seasonal naive (168h),Zi lucrătoare (Miercuri),1h,192.21,413.53,12.41,8.54
+Seasonal naive (168h),Zi nelucrătoare (Duminică),1h,188.0,320.72,8.64,8.68
+Seasonal naive (168h),Global (Val),1h,373.07,795.54,16.23,13.81
+Seasonal naive (168h),Global (Test),6h,205.86,333.91,9.25,8.74
+Seasonal naive (168h),Zi lucrătoare (Miercuri),6h,192.21,413.53,12.41,8.54
+Seasonal naive (168h),Zi nelucrătoare (Duminică),6h,188.0,320.72,8.64,8.68
+Seasonal naive (168h),Global (Val),6h,373.07,795.54,16.23,13.81
+Seasonal naive (168h),Global (Test),24h,205.86,333.91,9.25,8.74
+Seasonal naive (168h),Zi lucrătoare (Miercuri),24h,192.21,413.53,12.41,8.54
+Seasonal naive (168h),Zi nelucrătoare (Duminică),24h,188.0,320.72,8.64,8.68
+Seasonal naive (168h),Global (Val),24h,373.07,795.54,16.23,13.81
