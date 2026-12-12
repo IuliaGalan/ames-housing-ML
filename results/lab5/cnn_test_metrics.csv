@@ -1,10 +1,10 @@
 Model,Segment,Orizont,MAE,RMSE,MAPE (%),SMAPE (%)
-CNN 1D (cnn_kernel3),Global (Test),1h,209.63,289.21,11.17,10.42
-CNN 1D (cnn_kernel3),Zi lucrătoare (Miercuri),1h,143.26,184.95,7.2,6.57
-CNN 1D (cnn_kernel3),Zi nelucrătoare (Duminică),1h,274.87,347.39,14.81,13.62
-CNN 1D (cnn_kernel3),Global (Test),6h,210.52,292.44,11.16,10.33
-CNN 1D (cnn_kernel3),Zi lucrătoare (Miercuri),6h,165.58,212.5,8.12,7.58
-CNN 1D (cnn_kernel3),Zi nelucrătoare (Duminică),6h,244.3,341.77,14.05,12.83
-CNN 1D (cnn_kernel3),Global (Test),24h,225.5,316.84,11.56,10.88
-CNN 1D (cnn_kernel3),Zi lucrătoare (Miercuri),24h,183.04,219.84,9.12,8.46
-CNN 1D (cnn_kernel3),Zi nelucrătoare (Duminică),24h,264.19,362.62,16.78,15.06
+CNN 1D (cnn_window72),Global (Test),1h,228.46,311.37,12.05,11.09
+CNN 1D (cnn_window72),Zi lucrătoare (Miercuri),1h,170.81,230.25,6.97,6.74
+CNN 1D (cnn_window72),Zi nelucrătoare (Duminică),1h,307.27,370.5,16.91,15.3
+CNN 1D (cnn_window72),Global (Test),6h,236.45,320.54,11.69,12.26
+CNN 1D (cnn_window72),Zi lucrătoare (Miercuri),6h,179.54,248.08,7.29,8.07
+CNN 1D (cnn_window72),Zi nelucrătoare (Duminică),6h,277.41,363.6,14.53,13.41
+CNN 1D (cnn_window72),Global (Test),24h,229.86,312.83,13.55,11.86
+CNN 1D (cnn_window72),Zi lucrătoare (Miercuri),24h,150.91,183.91,8.59,7.88
+CNN 1D (cnn_window72),Zi nelucrătoare (Duminică),24h,290.12,402.11,17.49,15.43

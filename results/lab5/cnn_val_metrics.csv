@@ -1,4 +1,4 @@
 Model,Segment,Orizont,MAE,RMSE,MAPE (%),SMAPE (%)
-CNN 1D (cnn_kernel3),Global (Val),1h,233.28,338.08,11.98,10.71
-CNN 1D (cnn_kernel3),Global (Val),6h,218.45,304.07,11.45,10.49
-CNN 1D (cnn_kernel3),Global (Val),24h,231.46,317.18,11.67,10.84
+CNN 1D (cnn_window72),Global (Val),1h,254.04,349.06,14.46,12.46
+CNN 1D (cnn_window72),Global (Val),6h,237.33,339.66,11.13,10.4
+CNN 1D (cnn_window72),Global (Val),24h,244.47,371.01,16.22,13.25
