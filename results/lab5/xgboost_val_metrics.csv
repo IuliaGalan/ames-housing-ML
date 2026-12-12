@@ -1,0 +1,4 @@
+Model,Segment,Orizont,MAE,RMSE,MAPE (%),SMAPE (%)
+XGBoost,Global (Val),1h,131.29,208.28,5.35,5.29
+XGBoost,Global (Val),6h,174.21,260.73,7.99,7.48
+XGBoost,Global (Val),24h,207.67,338.34,9.86,8.73

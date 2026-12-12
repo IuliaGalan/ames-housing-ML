@@ -1,0 +1,4 @@
+Model,Segment,Orizont,MAE,RMSE,MAPE (%),SMAPE (%)
+GRU (gru_base),Global (Val),1h,150.33,229.37,6.43,6.31
+GRU (gru_base),Global (Val),6h,194.44,278.27,7.94,7.79
+GRU (gru_base),Global (Val),24h,212.38,307.86,10.43,9.53

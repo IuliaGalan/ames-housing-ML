@@ -1,0 +1,4 @@
+orizont,MAE CV (implicit),MAE CV (tuned),± std,n_estimators,learning_rate,max_depth,min_child_weight,subsample,colsample_bytree,reg_lambda
+1h,160.5,154.9,18.7,947,0.0104,10,14,0.673,0.6322,0.0397
+6h,233.9,227.7,36.1,634,0.0133,9,9,0.8299,0.6792,0.0241
+24h,248.4,242.8,29.3,472,0.0132,9,19,0.8767,0.6577,0.0459

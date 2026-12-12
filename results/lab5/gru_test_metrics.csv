@@ -1,0 +1,10 @@
+Model,Segment,Orizont,MAE,RMSE,MAPE (%),SMAPE (%)
+GRU (gru_base),Global (Test),1h,155.26,251.37,6.08,6.25
+GRU (gru_base),Zi lucrătoare (Miercuri),1h,103.3,134.56,3.53,3.51
+GRU (gru_base),Zi nelucrătoare (Duminică),1h,181.89,261.93,8.02,7.75
+GRU (gru_base),Global (Test),6h,198.02,287.53,8.27,8.43
+GRU (gru_base),Zi lucrătoare (Miercuri),6h,138.38,177.04,5.01,5.01
+GRU (gru_base),Zi nelucrătoare (Duminică),6h,272.23,354.86,11.26,10.62
+GRU (gru_base),Global (Test),24h,209.55,294.22,9.8,9.4
+GRU (gru_base),Zi lucrătoare (Miercuri),24h,205.74,236.92,9.22,8.54
+GRU (gru_base),Zi nelucrătoare (Duminică),24h,242.89,321.69,13.45,12.27

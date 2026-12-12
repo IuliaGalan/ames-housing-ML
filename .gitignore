@@ -237,3 +237,5 @@ results/lab4/cache/
 results/lab4/models/
 # Lab 4: rezultatele experimentelor (history.csv, predictions.csv) trebuie sa intre in git, desi mai sus e *.csv
 !results/lab4/**/*.csv
+# Lab 5: rezultatele (predictii, metrici) trebuie sa intre in git, desi mai sus e *.csv
+!results/lab5/*.csv

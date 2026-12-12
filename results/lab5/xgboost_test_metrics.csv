@@ -1,0 +1,10 @@
+Model,Segment,Orizont,MAE,RMSE,MAPE (%),SMAPE (%)
+XGBoost,Global (Test),1h,130.14,215.55,5.45,5.45
+XGBoost,Zi lucrătoare (Miercuri),1h,88.13,127.74,4.63,4.37
+XGBoost,Zi nelucrătoare (Duminică),1h,136.17,201.36,5.8,5.68
+XGBoost,Global (Test),6h,163.5,256.16,7.6,7.53
+XGBoost,Zi lucrătoare (Miercuri),6h,118.16,164.29,4.63,4.41
+XGBoost,Zi nelucrătoare (Duminică),6h,169.4,228.18,11.41,10.41
+XGBoost,Global (Test),24h,171.9,268.9,8.11,7.97
+XGBoost,Zi lucrătoare (Miercuri),24h,115.71,179.39,5.48,4.91
+XGBoost,Zi nelucrătoare (Duminică),24h,173.67,245.27,12.88,11.62
