@@ -29,3 +29,6 @@ lightgbm==4.7.0
 torch==2.15.0
 torchvision==0.29.2
 torchinfo==1.8.0
+
+# --- Lab 5: serii de timp (ARIMA/SARIMA din statsmodels.tsa, cerinta din PDF) ---
+statsmodels==0.15.0
